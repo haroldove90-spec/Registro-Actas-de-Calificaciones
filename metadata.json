@@ -1,0 +1,5 @@
+{
+  "name": "Actas de Calificaciones",
+  "description": "Una aplicación para crear, gestionar y exportar actas de calificaciones para cursos, incluyendo la firma del docente.",
+  "requestFramePermissions": []
+}
